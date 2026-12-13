@@ -13,11 +13,11 @@ I'm James. I love building utilities aimed at increasing Developer productivity 
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#6874](https://github.com/hoppscotch/hoppscotch/pull/6874) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-2. 🗣 Commented on [#6848](https://github.com/hoppscotch/hoppscotch/pull/6848#issuecomment-7457765077) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-3. ℹ️ Labeled PR [#6796](https://github.com/hoppscotch/hoppscotch/pull/6796) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-4. ℹ️ Labeled issue [#13](https://github.com/hoppscotch/hoppscotch-mcp-server/issues/13) in [hoppscotch/hoppscotch-mcp-server](https://github.com/hoppscotch/hoppscotch-mcp-server)
-5. ℹ️ Assigned PR [#34](https://github.com/hoppscotch/hoppscotch-mcp-server/pull/34) in [hoppscotch/hoppscotch-mcp-server](https://github.com/hoppscotch/hoppscotch-mcp-server)
+1. ℹ️ Labeled PR [#6845](https://github.com/hoppscotch/hoppscotch/pull/6845) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+2. ❌ Closed PR [#6874](https://github.com/hoppscotch/hoppscotch/pull/6874) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+3. 🗣 Commented on [#6848](https://github.com/hoppscotch/hoppscotch/pull/6848#issuecomment-7457765077) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+4. ℹ️ Labeled PR [#6796](https://github.com/hoppscotch/hoppscotch/pull/6796) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+5. ℹ️ Labeled issue [#13](https://github.com/hoppscotch/hoppscotch-mcp-server/issues/13) in [hoppscotch/hoppscotch-mcp-server](https://github.com/hoppscotch/hoppscotch-mcp-server)
 <!--END_SECTION:activity-->
 
 ---
