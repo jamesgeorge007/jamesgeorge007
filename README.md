@@ -13,11 +13,11 @@ I'm James. I love building utilities aimed at increasing Developer productivity 
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#6878](https://github.com/hoppscotch/hoppscotch/pull/6878) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-2. ❌ Closed PR [#6878](https://github.com/hoppscotch/hoppscotch/pull/6878) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-3. ℹ️ Labeled PR [#6845](https://github.com/hoppscotch/hoppscotch/pull/6845) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-4. ❌ Closed PR [#6874](https://github.com/hoppscotch/hoppscotch/pull/6874) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-5. 🗣 Commented on [#6848](https://github.com/hoppscotch/hoppscotch/pull/6848#issuecomment-7457765077) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+1. ℹ️ Labeled PR [#6924](https://github.com/hoppscotch/hoppscotch/pull/6924) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+2. ℹ️ Labeled PR [#6925](https://github.com/hoppscotch/hoppscotch/pull/6925) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+3. ℹ️ Labeled PR [#6878](https://github.com/hoppscotch/hoppscotch/pull/6878) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+4. ❌ Closed PR [#6878](https://github.com/hoppscotch/hoppscotch/pull/6878) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+5. ℹ️ Labeled PR [#6845](https://github.com/hoppscotch/hoppscotch/pull/6845) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
 <!--END_SECTION:activity-->
 
 ---
