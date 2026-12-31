@@ -13,11 +13,11 @@ I'm James. I love building utilities aimed at increasing Developer productivity 
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned issue [#6934](https://github.com/hoppscotch/hoppscotch/issues/6934) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-2. ℹ️ Labeled issue [#6934](https://github.com/hoppscotch/hoppscotch/issues/6934) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-3. ℹ️ Labeled PR [#6935](https://github.com/hoppscotch/hoppscotch/pull/6935) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-4. ℹ️ Labeled PR [#6923](https://github.com/hoppscotch/hoppscotch/pull/6923) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
-5. ℹ️ Labeled PR [#6924](https://github.com/hoppscotch/hoppscotch/pull/6924) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+1. ℹ️ Labeled PR [#6983](https://github.com/hoppscotch/hoppscotch/pull/6983) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+2. ℹ️ Assigned issue [#6934](https://github.com/hoppscotch/hoppscotch/issues/6934) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+3. ℹ️ Labeled issue [#6934](https://github.com/hoppscotch/hoppscotch/issues/6934) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+4. ℹ️ Labeled PR [#6935](https://github.com/hoppscotch/hoppscotch/pull/6935) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
+5. ℹ️ Labeled PR [#6923](https://github.com/hoppscotch/hoppscotch/pull/6923) in [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
 <!--END_SECTION:activity-->
 
 ---
